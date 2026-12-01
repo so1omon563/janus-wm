@@ -1,5 +1,7 @@
 Janus
 
+> **Project retired.** Janus was an exploration of native macOS window management and a learning project in Swift and SwiftUI. The source and design notes remain available for reference. Active development has ended, and no release is planned.
+
 Janus is a native macOS window manager focused on effortless tiling without sacrificing the flexibility of floating windows.
 
 Inspired by Pop!_OS and Hyprland, Janus aims to bring modern tiling workflows to macOS while remaining approachable for users who do not want to manage large configuration files or memorize dozens of keyboard shortcuts.
@@ -16,9 +18,7 @@ Goals
 
 Status
 
-Early development.
-
-Current focus is establishing reliable window discovery and manipulation through macOS Accessibility APIs.
+Retired in early development. The last development focus was establishing reliable window discovery and manipulation through macOS Accessibility APIs.
 
 MVP
 
